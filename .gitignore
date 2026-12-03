@@ -1,0 +1,16 @@
+# Secretos
+.env
+credenciales/
+*.json
+!package.json
+# Memoria local del agente
+*.sqlite
+*.sqlite-*
+# Datos reales: NUNCA se suben (solo los sintéticos de datos/)
+datos_reales/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
