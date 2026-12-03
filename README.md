@@ -3,7 +3,7 @@
 Proyecto de la Unidad 4 · Intel AI for Future Workforce – Agentic AI (INFOTEC).
 Autor: Óscar Sánchez Belmont.
 
-Un agente en **LangGraph** con un **modelo gratuito** (Llama 3.3 en Groq; Gemini como alternativa) que analiza una sábana de llamadas,
+Un agente en **LangGraph** con un **modelo gratuito** (gpt-oss-120b en Groq; Gemini como alternativa) que analiza una sábana de llamadas,
 ubica las antenas relevantes, consulta documentación técnica por **MCP** y, solo con
 **aprobación humana**, registra el resultado en **Google Sheets**.
 

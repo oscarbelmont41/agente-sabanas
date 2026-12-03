@@ -68,8 +68,8 @@ _IMEI = re.compile(r"(?<!\d)(\d{4})\d{7,9}(\d{3})(?!\d)")        # 14-16 dígito
 
 
 def redactar(texto: str) -> str:
-    """Enmascara teléfonos (55****1234) e IMEI (3500*******011) en la respuesta."""
+    """Enmascara teléfonos (55XXXX1234) e IMEI (3500XXXXXXX011) en la respuesta."""
     if not config.GUARDRAILS or not isinstance(texto, str):
         return texto
-    texto = _IMEI.sub(lambda m: f"{m.group(1)}*******{m.group(2)}", texto)
-    return _TEL.sub(lambda m: f"{m.group(1)}****{m.group(3)}", texto)
+    texto = _IMEI.sub(lambda m: f"{m.group(1)}XXXXXXX{m.group(2)}", texto)
+    return _TEL.sub(lambda m: f"{m.group(1)}XXXX{m.group(3)}", texto)
